@@ -1,6 +1,8 @@
-At the moment, there is no UI for creating a quiz for QuizApp. To solve this, make a POST request to [https://codebreakquizapp.herokuapp.com/upload](https://codebreakquizapp.herokuapp.com/upload). The request body should be a JSON of the following format.
+At the moment, there is no UI for creating a quiz for QuizApp. To solve this, make a POST request to [https://codebreakquizapp.herokuapp.com/upload](https://codebreakquizapp.herokuapp.com/upload) containing a JSON. The JSON should be under the parameter `quiz`.
 
-##Format
+#Format
+
+Here is an example of a quiz JSON.
 ```
 {
         "multiple_choice": [
@@ -62,3 +64,7 @@ This will be a list of words. Every word in this list should be a word that woul
 ### Text
 
 This will be the question text. Make sure that your question is clear, but it is not necessary.
+
+## Examples
+
+To see examples, look at `quizzes.json` inside the repository. Keep in mind that all quizzes are stored in a single file under a unique Quiz ID. 
